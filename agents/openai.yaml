@@ -1,0 +1,4 @@
+interface:
+  display_name: "原创短剧创作"
+  short_description: "从抽象节奏规律创作完整原创短剧，并执行原创性风险审查与报告"
+  default_prompt: "使用 $creating-original-short-dramas 根据我的题材或素材，确认平台与规格后创作完整原创短剧包并进行原创性审查。"
